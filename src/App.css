@@ -1,0 +1,125 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+.navbar {
+  background-color: #343a40; /* Dark background for the navbar */
+  border-bottom: 2px solid #000; /* Subtle border under navbar */
+}
+
+.navbar-brand {
+  color: #000 !important; /* White color for the brand text */
+  font-size: 1.5rem; /* Larger font for brand name */
+  font-weight: bold; /* Bold font for emphasis */
+}
+
+.navbar-brand:hover {
+  color: #FFB6C1 !important; /* Hover effect: gold color */
+}
+
+.nav-link {
+  color: #000 !important; /* White color for links */
+  font-size: 1.1rem; /* Slightly larger text */
+  padding: 10px 15px; /* Padding for better clickability */
+}
+
+.nav-link:hover {
+  color: #FFB6C1 !important; /* Hover effect: gold color */
+  background-color: rgba(255, 193, 7, 0.2); /* Light yellow background on hover */
+}
+
+.navbar-toggler {
+  border-color: #FFB6C1 !important; /* Yellow border for the toggle button */
+}
+
+.navbar-toggler-icon {
+  background-color: #FFB6C1 !important; /* Yellow icon for the toggle button */
+}
+
+.navbar-collapse {
+  display: flex;
+  justify-content: space-between; /* Ensure space between left and right navigation items */
+}
+
+.nav-dropdown {
+  background-color: #343a40; /* Match the dropdown background with the navbar */
+}
+
+.nav-dropdown .nav-link {
+  color: #000 !important; /* White color for dropdown links */
+}
+
+.nav-dropdown .nav-link:hover {
+  color: #FFB6C1 !important; /* Hover effect for dropdown items */
+  background-color: rgba(255, 193, 7, 0.2); /* Light yellow background */
+}
+
+.nav-dropdown-divider {
+  border-color: #FFB6C1 !important; /* Divider color in dropdown */
+}
+
+.navbar .nav-item {
+  margin-right: 15px; /* Space out the items slightly */
+}
+
+/* Make Navbar responsive */
+@media (max-width: 992px) {
+  .navbar-collapse {
+    background-color: #343a40; /* Dark background for collapsed state */
+  }
+
+  .nav-link {
+    font-size: 1rem; /* Slightly smaller font size for mobile */
+    padding: 10px; /* Adjust padding for mobile */
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.3rem; /* Slightly smaller font for the brand on mobile */
+  }
+
+  .navbar-nav {
+    text-align: center; /* Center text for nav links on small screens */
+  }
+}
