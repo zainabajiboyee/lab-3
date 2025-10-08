@@ -6,6 +6,8 @@ import Content from './components/content';
 import Header from './components/Header';
 import Footer from './components/footer';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import Read from './components/read';
+import Create from './components/create';
 
 // Import Bootstrap components for building the navbar
 import Container from 'react-bootstrap/Container';
@@ -54,8 +56,8 @@ function App() {
     </Navbar>
     <Routes>
       <Route path='/' element={<Content />} />
-      <Route path='/read' element={ <h1>Read Component</h1>} />
-      <Route path='/create' element={<h1>Create Component</h1>} />
+      <Route path='/read' element={ <Read />} />
+      <Route path='/create' element={<Create />} />
     </Routes>
   </BrowserRouter>
 
